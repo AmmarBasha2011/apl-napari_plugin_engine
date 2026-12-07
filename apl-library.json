@@ -1,0 +1,20 @@
+{
+  "name": "napari_plugin_engine",
+  "package": "napari-plugin-engine",
+  "version": "1.0.0",
+  "title": "مكتبة napari_plugin_engine — مكتبة napari_plugin_engine للغة APL للغة APL",
+  "description": "مكتبة napari_plugin_engine للغة APL. كلمات عربية للغة APL تلف حزمة napari_plugin_engine.",
+  "entry": "napari_plugin_engine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "napari-plugin-engine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "napari_plugin_engine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-napari_plugin_engine"
+}
